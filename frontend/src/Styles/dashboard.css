@@ -1,0 +1,531 @@
+/* Dashboard CSS - Modern Design Pattern */
+
+:root {
+    --dashboard-primary: #0077B6;
+    --dashboard-secondary: #023E8A;
+    --dashboard-accent: #03DAC6;
+    --dashboard-light: #E0F2F1;
+    --dashboard-dark: #f5f5f5;
+    --dashboard-border: #E0E0E0;
+    --dashboard-shadow: rgba(0, 119, 182, 0.1);
+}
+
+/* Main Wrapper */
+.dashboard-main-wrapper {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 20px;
+    background-color: #FAFAFA;
+    border-radius: 8px;
+}
+
+/* Header */
+.dashboard-header {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid var(--dashboard-primary);
+}
+
+.dashboard-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--dashboard-primary);
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+.dashboard-subtitle {
+    font-size: 14px;
+    color: #999;
+    margin: 0;
+}
+
+/* Stats Grid */
+.dashboard-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: linear-gradient(135deg, #fff 0%, #f9fafb 100%);
+    border: 1px solid var(--dashboard-border);
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 2px 8px var(--dashboard-shadow);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--dashboard-primary) 0%, var(--dashboard-accent) 100%);
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0, 119, 182, 0.15);
+}
+
+.stat-card.total-sales {
+    background: linear-gradient(135deg, #E3F2FD 0%, #FFFFFF 100%);
+    grid-column: 1 / -1;
+}
+
+.stat-card.products {
+    --card-color: #4CAF50;
+}
+
+.stat-card.orders {
+    --card-color: #FF9800;
+}
+
+.stat-card.users {
+    --card-color: #9C27B0;
+}
+
+.stat-card.out-of-stock {
+    --card-color: #F44336;
+}
+
+.stat-icon {
+    font-size: 32px;
+    line-height: 1;
+}
+
+.stat-content {
+    flex: 1;
+}
+
+.stat-label {
+    font-size: 13px;
+    color: #999;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 4px;
+}
+
+.stat-value {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--dashboard-primary);
+}
+
+.stat-link {
+    font-size: 12px;
+    color: var(--dashboard-accent);
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 8px;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.stat-link:hover {
+    color: var(--dashboard-primary);
+    transform: translateX(2px);
+}
+
+/* Controls Section */
+.dashboard-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    background: #FFFFFF;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid var(--dashboard-border);
+    box-shadow: 0 2px 4px var(--dashboard-shadow);
+}
+
+.dashboard-filters {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.filter-group label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.filter-input {
+    padding: 8px 12px;
+    border: 1px solid var(--dashboard-border);
+    border-radius: 4px;
+    font-size: 14px;
+    background: #FFFFFF;
+    color: #333;
+    transition: all 0.3s ease;
+    min-width: 180px;
+}
+
+.filter-input:focus {
+    outline: none;
+    border-color: var(--dashboard-primary);
+    box-shadow: 0 0 0 3px rgba(0, 119, 182, 0.1);
+}
+
+.btn-clear {
+    padding: 8px 16px;
+    background-color: #F5F5F5;
+    border: 1px solid var(--dashboard-border);
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    color: #666;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.btn-clear:hover {
+    background-color: #EEEEEE;
+    border-color: var(--dashboard-primary);
+    color: var(--dashboard-primary);
+}
+
+.dashboard-export {
+    display: flex;
+    gap: 10px;
+}
+
+.export-btn {
+    padding: 10px 18px;
+    background: linear-gradient(135deg, var(--dashboard-primary) 0%, var(--dashboard-secondary) 100%);
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.export-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 119, 182, 0.3);
+}
+
+/* Chart Selection */
+.dashboard-chart-selection {
+    background: #FFFFFF;
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid var(--dashboard-border);
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px var(--dashboard-shadow);
+}
+
+.dashboard-chart-selection label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--dashboard-primary);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.chart-checkboxes {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.chart-checkboxes label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #666;
+    text-transform: none;
+    letter-spacing: normal;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    margin: 0;
+}
+
+/* Charts Container */
+.dashboard-charts {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.chart-container {
+    display: grid;
+}
+
+.chart-container.full-width {
+    grid-column: 1 / -1;
+}
+
+.chart-container.half-width {
+    grid-column: span 1;
+}
+
+.chart-card {
+    background: #FFFFFF;
+    border: 1px solid var(--dashboard-border);
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 8px var(--dashboard-shadow);
+    transition: all 0.3s ease;
+}
+
+.chart-card:hover {
+    box-shadow: 0 8px 16px rgba(0, 119, 182, 0.15);
+}
+
+.chart-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--dashboard-primary);
+    margin: 0 0 16px 0;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--dashboard-light);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .dashboard-main-wrapper {
+        padding: 15px;
+    }
+
+    .dashboard-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+
+    .stat-card.total-sales {
+        grid-column: 1 / -1;
+    }
+
+    .dashboard-controls {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+
+    .dashboard-filters {
+        flex-direction: column;
+    }
+
+    .filter-input {
+        min-width: 100%;
+    }
+
+    .dashboard-export {
+        justify-content: flex-start;
+    }
+
+    .chart-container.half-width {
+        grid-column: 1 / -1;
+    }
+
+    .dashboard-charts {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-main-wrapper {
+        padding: 12px;
+    }
+
+    .dashboard-title {
+        font-size: 22px;
+    }
+
+    .dashboard-header {
+        margin-bottom: 20px;
+        padding-bottom: 16px;
+    }
+
+    .dashboard-stats-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin-bottom: 16px;
+    }
+
+    .stat-card {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .stat-icon {
+        font-size: 28px;
+    }
+
+    .stat-value {
+        font-size: 20px;
+    }
+
+    .dashboard-controls {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .dashboard-chart-selection {
+        padding: 12px;
+        margin-bottom: 15px;
+    }
+
+    .chart-checkboxes {
+        gap: 12px;
+    }
+
+    .chart-card {
+        padding: 15px;
+    }
+
+    .chart-title {
+        font-size: 14px;
+        margin-bottom: 12px;
+    }
+
+    .dashboard-charts {
+        gap: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .dashboard-main-wrapper {
+        padding: 10px;
+    }
+
+    .dashboard-title {
+        font-size: 18px;
+    }
+
+    .dashboard-stats-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        margin-bottom: 12px;
+    }
+
+    .stat-card {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .stat-icon {
+        font-size: 24px;
+    }
+
+    .stat-label {
+        font-size: 11px;
+    }
+
+    .stat-value {
+        font-size: 18px;
+    }
+
+    .stat-link {
+        font-size: 11px;
+    }
+
+    .dashboard-controls {
+        padding: 12px;
+        gap: 10px;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .dashboard-filters {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .filter-input {
+        min-width: 100%;
+        font-size: 13px;
+        padding: 6px 10px;
+    }
+
+    .btn-clear {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .export-btn {
+        width: 100%;
+        justify-content: center;
+        padding: 12px;
+    }
+
+    .dashboard-export {
+        width: 100%;
+        justify-content: stretch;
+    }
+
+    .filter-group label {
+        font-size: 11px;
+    }
+
+    .dashboard-chart-selection {
+        padding: 10px;
+        margin-bottom: 12px;
+    }
+
+    .dashboard-chart-selection label:first-child {
+        font-size: 12px;
+        margin-bottom: 10px;
+    }
+
+    .chart-checkboxes {
+        gap: 8px;
+        flex-direction: column;
+    }
+
+    .chart-checkboxes label {
+        font-size: 13px;
+    }
+
+    .chart-card {
+        padding: 12px;
+    }
+
+    .chart-title {
+        font-size: 13px;
+        margin-bottom: 10px;
+    }
+
+    .dashboard-charts {
+        gap: 10px;
+    }
+}

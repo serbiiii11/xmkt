@@ -1,0 +1,946 @@
+html,
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  width: 100%;
+  height: 100%;
+  margin: 0px;
+  padding: 0px;
+  overflow-x: hidden;
+  background: linear-gradient(to bottom, #03045E 0%, #023E8A 100%);
+  color: #CAF0F8;
+}
+
+/* Scroll Bar */
+::-webkit-scrollbar-track {
+  background-color: #023E8A;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  background-color: #023E8A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #0077B6 0%, #0096C7 100%);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #00B4D8 0%, #48CAE4 100%);
+}
+
+/* Navigation */
+nav {
+  background: linear-gradient(135deg, #03045E 0%, #023E8A 50%, #03045E 100%);
+  padding: 1.2rem 1rem;
+  border-bottom: 3px solid #0077B6;
+  box-shadow: 0 4px 20px rgba(0, 119, 182, 0.3);
+}
+
+#search_btn {
+  background: linear-gradient(135deg, #0077B6 0%, #0096C7 100%);
+  color: white;
+  border: 2px solid #00B4D8;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+#search_btn:hover {
+  background: linear-gradient(135deg, #00B4D8 0%, #48CAE4 100%);
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0, 180, 216, 0.6);
+}
+
+.input-group {
+  width: 90%;
+  margin-right: 35%;
+}
+
+#search_field {
+  height: 2.4rem;
+  padding: 1rem;
+  background-color: #023E8A;
+  color: white;
+  border: 2px solid #0077B6;
+  transition: border-color 0.3s ease;
+}
+
+#search_field:focus {
+  background-color: #03045E;
+  border-color: #0077B6;
+  color: white;
+  outline: none;
+  box-shadow: 0 0 10px rgba(0, 119, 182, 0.3);
+}
+
+#login_btn,
+#view_btn {
+  background: linear-gradient(135deg, #0077B6 0%, #0096C7 100%);
+  padding: 0.5rem 2rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  color: white;
+  border: 2px solid #00B4D8;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+#login_btn:hover,
+#view_btn:hover {
+  background: linear-gradient(135deg, #00B4D8 0%, #48CAE4 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(0, 180, 216, 0.5);
+}
+
+#cart {
+  font-size: 1rem;
+  color: white;
+}
+
+#cart_count {
+  background: linear-gradient(135deg, #0077B6 0%, #0096C7 100%);
+  padding: 0.3rem 0.6rem;
+  border-radius: 50%;
+  color: white;
+  font-weight: bold;
+  font-size: 0.9rem;
+  border: 2px solid #00B4D8;
+}
+
+/* Home page */
+#products_heading {
+  margin-top: 2rem;
+  color: #48CAE4;
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-align: center;
+  text-shadow: 0 0 10px rgba(72, 202, 228, 0.5);
+}
+
+.card {
+  height: 100%;
+  background: linear-gradient(135deg, #023E8A 0%, #0077B6 100%);
+  border: 2px solid #0096C7;
+  transition: all 0.3s ease;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #00B4D8;
+  box-shadow: 0 10px 30px rgba(0, 180, 216, 0.4);
+}
+
+.card-title a {
+  color: #CAF0F8;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.card-title a:hover {
+  color: #48CAE4;
+  text-decoration: none;
+  text-shadow: 0 0 5px rgba(72, 202, 228, 0.5);
+}
+
+.card-body {
+  padding: 1.5rem;
+  background: rgba(2, 62, 138, 0.8);
+}
+
+.card-text {
+  font-size: 1.5rem;
+  color: #00B4D8;
+  font-weight: bold;
+}
+
+#view_btn {
+  background: linear-gradient(135deg, #0077B6 0%, #0096C7 100%);
+  color: white;
+  border: 2px solid #00B4D8;
+  text-transform: uppercase;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.card-img-top {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.card:hover .card-img-top {
+  transform: scale(1.1);
+}
+
+.ratings {
+  font-size: 1.2rem;
+  color: #48CAE4;
+}
+
+#no_of_reviews {
+  font-size: 0.85rem;
+  color: #90E0EF;
+  margin-left: 0.5rem;
+}
+
+/* Footer */
+footer {
+  margin-top: 8rem;
+  color: #90E0EF;
+  bottom: 0;
+  width: 100%;
+  background: linear-gradient(135deg, #03045E 0%, #023E8A 100%);
+  border-top: 3px solid #0077B6;
+  padding: 2rem 0;
+}
+
+/* Ratings */
+.rating-outer {
+  display: inline-block;
+  position: relative;
+  font-family: FontAwesome;
+  color: #0096C7;
+}
+
+.rating-outer::before {
+  content: '\f006 \f006 \f006 \f006 \f006';
+}
+
+.rating-inner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  width: 0;
+}
+
+.rating-inner::before {
+  content: '\f005 \f005 \f005 \f005 \f005';
+  color: #48CAE4;
+}
+
+/* Product Details Page */
+#product_id {
+  color: #90E0EF;
+  font-size: 0.8rem;
+}
+
+#product_price {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #00B4D8;
+  text-shadow: 0 0 10px rgba(0, 180, 216, 0.3);
+}
+
+#cart_btn,
+#review_btn {
+  border-radius: 5px;
+  background: linear-gradient(135deg, #0077B6 0%, #0096C7 100%);
+  border: 2px solid #00B4D8;
+  padding: 0.7rem 2.5rem;
+  color: white;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+#cart_btn:hover,
+#review_btn:hover {
+  background: linear-gradient(135deg, #00B4D8 0%, #48CAE4 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(0, 180, 216, 0.5);
+}
+
+#product_seller {
+  color: #90E0EF;
+  font-size: 0.9rem;
+}
+
+#stock_status {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-left: 0.3rem;
+}
+
+.redColor {
+  color: #00B4D8;
+}
+
+.greenColor {
+  color: #48CAE4;
+}
+
+#product_image {
+  margin-top: 9rem;
+}
+
+/* Loader */
+.loader {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 20%;
+  width: 80px;
+  height: 80px;
+  padding-left: 0;
+}
+
+.loader:after {
+  content: ' ';
+  display: block;
+  width: 64px;
+  height: 64px;
+  margin: 8px;
+  border-radius: 50%;
+  border: 6px solid #0077B6;
+  border-color: #0077B6 transparent #0077B6 transparent;
+  animation: lds-dual-ring 1.2s linear infinite;
+}
+
+@keyframes lds-dual-ring {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Cart */
+.cart-item {
+  margin: 1.8rem 0rem;
+  padding: 1rem;
+  background: linear-gradient(135deg, #023E8A 0%, #0077B6 100%);
+  border: 2px solid #0096C7;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.cart-item:hover {
+  border-color: #00B4D8;
+  box-shadow: 0 5px 20px rgba(0, 180, 216, 0.3);
+}
+
+.cart-item a {
+  color: #ADE8F4;
+}
+
+#delete_cart_item {
+  color: #00B4D8;
+  background: transparent;
+  padding: 0.3rem 0.5rem;
+  font-size: 1.3rem;
+  border: 2px solid #00B4D8;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+#delete_cart_item:hover {
+  background: #00B4D8;
+  color: white;
+  transform: scale(1.1);
+}
+
+#card_item_price {
+  color: #00B4D8;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+#checkout_btn,
+.review-btn {
+  background: linear-gradient(135deg, #0077B6 0%, #0096C7 100%);
+  border: 2px solid #00B4D8;
+  margin-top: 2rem;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  text-transform: uppercase;
+  padding: 0.8rem 2rem;
+  transition: all 0.3s ease;
+}
+
+#checkout_btn:hover,
+.review-btn:hover {
+  background: linear-gradient(135deg, #00B4D8 0%, #48CAE4 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(0, 180, 216, 0.5);
+}
+
+#view_order_details {
+  background: linear-gradient(135deg, #0077B6 0%, #0096C7 100%);
+  border: 2px solid #00B4D8;
+  color: white;
+}
+
+#order_summary {
+  border: 2px solid #0077B6;
+  border-radius: 10px;
+  padding: 2rem 1.5rem;
+  background: linear-gradient(135deg, #023E8A 0%, #0077B6 100%);
+  box-shadow: 0 5px 20px rgba(0, 119, 182, 0.3);
+}
+
+.order-summary-values {
+  float: right;
+  font-weight: bold;
+  color: #00B4D8;
+}
+
+.stockCounter input {
+  border: 2px solid #0096C7;
+  width: 3rem;
+  text-align: center;
+  background: #023E8A;
+  color: white;
+  border-radius: 5px;
+}
+
+.plus,
+.minus {
+  padding: 0.3rem 0.7rem;
+  background: linear-gradient(135deg, #0077B6 0%, #0096C7 100%);
+  color: white;
+  border: 2px solid #00B4D8;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.plus:hover,
+.minus:hover {
+  background: linear-gradient(135deg, #00B4D8 0%, #48CAE4 100%);
+  transform: scale(1.1);
+}
+
+.stockCounter input::-webkit-outer-spin-button,
+.stockCounter input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.form-control:disabled,
+.form-control[readonly] {
+  background-color: #023E8A;
+  color: #90E0EF;
+  border-color: #0096C7;
+}
+
+/* Login & Register */
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 5rem;
+  font-weight: 700;
+}
+
+.wrapper form {
+  padding: 3rem;
+  background: linear-gradient(135deg, #023E8A 0%, #0077B6 100%);
+  border: 2px solid #0077B6;
+  border-radius: 15px;
+  box-shadow: 0 10px 40px rgba(0, 119, 182, 0.3);
+}
+
+.wrapper form .btn {
+  background: linear-gradient(135deg, #0077B6 0%, #0096C7 100%);
+  border: 2px solid #00B4D8;
+  color: white;
+  margin-top: 2.5rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.wrapper form .btn:hover {
+  background: linear-gradient(135deg, #00B4D8 0%, #48CAE4 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(0, 180, 216, 0.5);
+}
+
+.wrapper form a {
+  font-size: 0.9rem;
+  color: #90E0EF;
+}
+
+.wrapper form a:hover {
+  color: #48CAE4;
+}
+
+.wrapper form input,
+.wrapper form select,
+.wrapper form textarea {
+  background: #023E8A;
+  border: 2px solid #0096C7;
+  color: white;
+}
+
+.wrapper form input:focus,
+.wrapper form select:focus,
+.wrapper form textarea:focus {
+  background: #03045E;
+  border-color: #0077B6;
+  color: white;
+  box-shadow: 0 0 10px rgba(0, 119, 182, 0.3);
+}
+
+.wrapper form label {
+  color: #ADE8F4;
+}
+
+/* Avatar */
+.avatar {
+  display: inline-block;
+  margin-bottom: 0;
+  height: 3rem;
+  width: 3rem;
+  border-radius: 50%;
+  border: 2px solid #0077B6;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rounded-circle {
+  border-radius: 50% !important;
+}
+
+.btn.focus,
+.btn:focus {
+  outline: 0;
+  box-shadow: 0 0 10px rgba(0, 119, 182, 0.3);
+}
+
+/* Header User Profile */
+.avatar-nav {
+  margin-right: 0.6rem;
+  height: 2.2rem;
+  width: 2.2rem;
+  border: 2px solid #0077B6;
+}
+
+/* Checkout Steps */
+.checkout-progress div {
+  box-sizing: border-box;
+}
+
+.checkout-progress {
+  display: block;
+  clear: both;
+  margin: 20px auto;
+  width: auto;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  overflow: auto;
+}
+
+.step {
+  margin: 0;
+  border: 0;
+  letter-spacing: 1px;
+  line-height: 30px;
+  padding: 5px 10px 5px 15px;
+  color: #90E0EF;
+  text-decoration: none;
+  cursor: default;
+  font-weight: bold;
+  float: left;
+  height: auto;
+  text-transform: uppercase;
+}
+
+.incomplete {
+  background: #023E8A;
+}
+
+.active-step {
+  background: linear-gradient(135deg, #0077B6 0%, #0096C7 100%);
+  color: #fff;
+}
+
+.triangle-active {
+  float: left;
+  width: 0;
+  border-top: 20px solid transparent;
+  border-left: 15px solid #0077B6;
+  border-bottom: 20px solid transparent;
+  margin-left: -1px;
+}
+
+.triangle2-active {
+  width: 0;
+  float: left;
+  border-top: 20px solid #0077B6;
+  border-left: 15px solid #03045E;
+  border-bottom: 20px solid #0077B6;
+  margin-right: -1px;
+}
+
+.triangle-incomplete {
+  float: left;
+  width: 0;
+  border-top: 20px solid transparent;
+  border-left: 15px solid #023E8A;
+  border-bottom: 20px solid transparent;
+  margin-left: -1px;
+}
+
+.triangle2-incomplete {
+  width: 0;
+  float: left;
+  border-top: 20px solid #023E8A;
+  border-left: 15px solid #03045E;
+  border-bottom: 20px solid #023E8A;
+  margin-right: -1px;
+}
+
+/* User Profile */
+.avatar-profile {
+  height: 16rem;
+  width: 16rem;
+  border: 3px solid #0077B6;
+}
+
+.user-info h4 {
+  font-weight: 800;
+  color: #00B4D8;
+  margin-top: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.user-info p {
+  font-size: 1.1rem;
+  color: #ADE8F4;
+}
+
+#edit_profile {
+  background: linear-gradient(135deg, #0077B6 0%, #0096C7 100%);
+  border: 2px solid #00B4D8;
+  color: white;
+}
+
+/* Confirm Order */
+.order-confirm p,
+.order-details p {
+  margin-left: 1.5rem;
+  color: #ADE8F4;
+}
+
+.update-btn {
+  background: linear-gradient(135deg, #0077B6 0%, #0096C7 100%);
+  border: 2px solid #00B4D8;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.update-btn:hover {
+  background: linear-gradient(135deg, #00B4D8 0%, #48CAE4 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(0, 180, 216, 0.5);
+}
+
+/* Admin Sidebar */
+.sidebar-wrapper {
+  display: flex;
+  width: 100%;
+  align-items: stretch;
+  min-height: 100vh;
+  font-weight: normal;
+  margin-top: 0;
+  height: 100%;
+  left: 0;
+  top: 0;
+  z-index: 10;
+}
+
+#sidebar {
+  min-width: 100%;
+  max-width: 100%;
+  background: linear-gradient(135deg, #03045E 0%, #023E8A 100%);
+  color: #fff;
+  transition: all 0.3s;
+  border-right: 3px solid #0077B6;
+}
+
+#sidebar.active {
+  margin-left: -250px;
+}
+
+#sidebar .sidebar-header {
+  padding: 20px;
+  background: linear-gradient(135deg, #03045E 0%, #023E8A 100%);
+  border-bottom: 2px solid #0077B6;
+}
+
+#sidebar ul.components {
+  padding: 5px 0px;
+  border-bottom: 2px solid #0077B6;
+}
+
+#sidebar ul li a {
+  padding: 12px;
+  font-size: 1.1em;
+  display: block;
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+#sidebar ul li a:hover {
+  color: white;
+  background: linear-gradient(135deg, #0077B6 0%, #0096C7 100%);
+  border-left: 4px solid #00B4D8;
+}
+
+#sidebar ul li a i {
+  margin-right: 0.5rem;
+  color: #48CAE4;
+}
+
+#sidebar ul li.active > a,
+a[aria-expanded='true'] {
+  color: #fff;
+  background: linear-gradient(135deg, #0077B6 0%, #0096C7 100%);
+}
+
+a[data-toggle='collapse'] {
+  position: relative;
+}
+
+.dropdown-toggle::after {
+  display: block;
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%);
+}
+
+ul ul a {
+  font-size: 1rem !important;
+  padding-left: 30px !important;
+  background: #023E8A;
+}
+
+ul.CTAs {
+  padding: 20px;
+}
+
+ul.CTAs a {
+  text-align: center;
+  font-size: 0.9em !important;
+  display: block;
+  border-radius: 5px;
+  margin-bottom: 5px;
+}
+
+/* Products List Admin */
+#products_table .btn {
+  padding: 0.3rem 0.7rem;
+  margin-left: 0.4rem;
+}
+
+/* Dashboard */
+.card-font-size {
+  font-size: 1.5rem;
+}
+
+/* Reviews */
+.rating {
+  margin-top: 10rem;
+}
+
+.stars {
+  height: 100px;
+  display: flex;
+  align-items: center;
+  padding-left: 0;
+}
+
+.star {
+  display: inline;
+  list-style: none;
+  font-size: 3rem;
+  padding-left: 0.9rem;
+  color: #0096C7;
+  transition: all 0.3s ease;
+}
+
+.star:first-child {
+  padding-left: 0;
+}
+
+.star:hover {
+  color: #48CAE4;
+  transform: scale(1.2);
+}
+
+.orange {
+  color: #00B4D8;
+}
+
+.yellow {
+  color: #48CAE4;
+}
+
+.review_user {
+  font-size: 0.8rem;
+  color: #90E0EF;
+}
+
+#notificationHeader {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+  color: #00B4D8;
+}
+
+#notificationBody {
+  margin-top: 10px;
+  text-align: center;
+  color: #ADE8F4;
+}
+
+#imageContainer {
+  display: flex;
+  align-items: center;
+  height: 100px;
+  object-fit: contain;
+}
+
+/* Container background */
+.container,
+.container-fluid {
+  background: transparent;
+}
+
+/* MUI Slider customization for Ocean theme */
+.MuiSlider-root {
+  color: #0077B6 !important;
+}
+
+.MuiSlider-thumb {
+  background-color: #00B4D8 !important;
+  border: 2px solid #fff !important;
+}
+
+.MuiSlider-track {
+  background: linear-gradient(90deg, #0077B6 0%, #00B4D8 100%) !important;
+}
+
+.MuiSlider-rail {
+  background-color: #0096C7 !important;
+}
+
+/* MUI Pagination customization */
+.MuiPagination-root {
+  background: transparent !important;
+}
+
+.MuiPaginationItem-root {
+  color: #CAF0F8 !important;
+  border-color: #0077B6 !important;
+  background: #023E8A !important;
+}
+
+.MuiPaginationItem-root:hover {
+  background: #0077B6 !important;
+  transform: scale(1.1);
+}
+
+.MuiPaginationItem-root.Mui-selected {
+  background: linear-gradient(135deg, #0077B6 0%, #0096C7 100%) !important;
+  border-color: #00B4D8 !important;
+}
+
+/* Tables */
+table {
+  background: linear-gradient(135deg, #023E8A 0%, #0077B6 100%) !important;
+  color: white !important;
+  border: 2px solid #0077B6 !important;
+}
+
+table thead {
+  background: linear-gradient(135deg, #0077B6 0%, #0096C7 100%) !important;
+  color: white !important;
+}
+
+table tbody tr {
+  border-bottom: 1px solid #0096C7 !important;
+}
+
+table tbody tr:hover {
+  background: rgba(0, 119, 182, 0.1) !important;
+}
+
+/* Form controls */
+.form-control {
+  background: #023E8A !important;
+  border: 2px solid #0096C7 !important;
+  color: white !important;
+}
+
+.form-control:focus {
+  background: #03045E !important;
+  border-color: #0077B6 !important;
+  box-shadow: 0 0 10px rgba(0, 119, 182, 0.3) !important;
+}
+
+/* Buttons */
+.btn-primary {
+  background: linear-gradient(135deg, #0077B6 0%, #0096C7 100%) !important;
+  border: 2px solid #00B4D8 !important;
+  color: white !important;
+  font-weight: bold !important;
+  text-transform: uppercase !important;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #00B4D8 0%, #48CAE4 100%) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 5px 20px rgba(0, 180, 216, 0.5) !important;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  color: #CAF0F8;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Links */
+a {
+  color: #00B4D8;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  color: #48CAE4;
+  text-decoration: none;
+}
+
+/* Ocean wave accent */
+.racing-stripe {
+  height: 5px;
+  background: linear-gradient(90deg, #0077B6 0%, #00B4D8 50%, #0077B6 100%);
+  margin: 2rem 0;
+}
+
+/* Search */

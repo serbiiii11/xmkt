@@ -1,0 +1,422 @@
+/* Premium Confirm Order Styles */
+:root {
+    --confirm-primary: #0077B6;
+    --confirm-dark: #023E8A;
+    --confirm-light: #00B4D8;
+    --confirm-accent: #90E0EF;
+    --confirm-bg: #f0f7ff;
+    --confirm-border: #CAF0F8;
+}
+
+.confirm-order-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 2rem;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ffffff 0%, #f0f7ff 100%);
+}
+
+.confirm-order-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: 2rem;
+}
+
+/* ===== CARD SECTIONS ===== */
+.confirm-card {
+    background: #fff;
+    border-radius: 16px;
+    border: 2px solid var(--confirm-accent);
+    padding: 1.5rem;
+    box-shadow: 0 8px 20px rgba(0, 119, 182, 0.1);
+}
+
+.confirm-card-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--confirm-accent);
+}
+
+.confirm-card-icon {
+    font-size: 1.5rem;
+    color: var(--confirm-primary);
+    flex-shrink: 0;
+}
+
+.confirm-card-title {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: var(--confirm-dark);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0;
+}
+
+.confirm-card-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--confirm-primary) 0%, var(--confirm-light) 100%);
+    color: #fff;
+    border-radius: 20px;
+    padding: 4px 12px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin-left: auto;
+}
+
+/* ===== SHIPPING INFORMATION ===== */
+.shipping-info-group {
+    margin-bottom: 1.25rem;
+}
+
+.shipping-info-label {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.3rem;
+    display: block;
+}
+
+.shipping-info-value {
+    font-size: 0.95rem;
+    color: var(--confirm-dark);
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+/* ===== ORDER ITEMS ===== */
+.confirm-items-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.confirm-item-card {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem;
+    background: linear-gradient(135deg, #ffffff 0%, #f0f7ff 100%);
+    border: 2px solid var(--confirm-accent);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.confirm-item-card:hover {
+    border-color: var(--confirm-primary);
+    box-shadow: 0 4px 12px rgba(0, 119, 182, 0.1);
+}
+
+.confirm-item-image {
+    width: 90px;
+    height: 90px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 2px solid var(--confirm-accent);
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.confirm-item-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.confirm-item-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.confirm-item-name {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--confirm-dark);
+    text-decoration: none;
+    margin-bottom: 0.5rem;
+    display: block;
+    transition: color 0.3s ease;
+    word-break: break-word;
+}
+
+.confirm-item-name:hover {
+    color: var(--confirm-primary);
+}
+
+.confirm-item-qty {
+    font-size: 0.85rem;
+    color: #64748b;
+    font-weight: 500;
+}
+
+.confirm-item-total {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--confirm-primary);
+    text-align: right;
+    white-space: nowrap;
+}
+
+/* ===== ORDER SUMMARY ===== */
+.confirm-summary-card {
+    position: sticky;
+    top: 2rem;
+    height: fit-content;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 0;
+    font-size: 0.95rem;
+}
+
+.summary-row-label {
+    color: #64748b;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.summary-row-value {
+    color: var(--confirm-dark);
+    font-weight: 700;
+}
+
+.summary-divider {
+    height: 2px;
+    background: linear-gradient(to right, transparent, var(--confirm-accent), transparent);
+    margin: 1rem 0;
+}
+
+.summary-row-total {
+    padding: 1rem 0;
+    font-size: 1.1rem;
+}
+
+.summary-total-price {
+    color: var(--confirm-primary) !important;
+    font-size: 1.3rem !important;
+    font-weight: 800 !important;
+}
+
+/* ===== ALERTS ===== */
+.confirm-alert {
+    padding: 1rem;
+    border-radius: 10px;
+    border-left: 4px solid;
+    margin: 1rem 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.confirm-alert-success {
+    background: #ecfdf5;
+    border-left-color: #10b981;
+    color: #047857;
+}
+
+.confirm-alert-info {
+    background: #eff6ff;
+    border-left-color: var(--confirm-primary);
+    color: var(--confirm-dark);
+}
+
+.confirm-alert-icon {
+    display: inline-block;
+    margin-right: 0.5rem;
+    font-weight: 700;
+}
+
+/* ===== ACTION BUTTONS ===== */
+.confirm-btn {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 0.75rem;
+    border: none;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.confirm-btn-primary {
+    background: linear-gradient(135deg, var(--confirm-primary) 0%, var(--confirm-light) 100%);
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(0, 119, 182, 0.3);
+}
+
+.confirm-btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 119, 182, 0.4);
+}
+
+.confirm-btn-secondary {
+    background: #f3f4f6;
+    color: #64748b;
+    border: 2px solid var(--confirm-accent);
+}
+
+.confirm-btn-secondary:hover {
+    background: var(--confirm-bg);
+    border-color: var(--confirm-primary);
+    color: var(--confirm-primary);
+}
+
+/* ===== SECURITY BADGE ===== */
+.confirm-security-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 1rem;
+    background: linear-gradient(135deg, #ffffff 0%, #f0f7ff 100%);
+    border-radius: 8px;
+    border: 2px solid var(--confirm-accent);
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: #64748b;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* ===== INFO BOX ===== */
+.confirm-info-box {
+    padding: 1rem;
+    background: linear-gradient(135deg, #ffffff 0%, #f0f7ff 100%);
+    border-radius: 8px;
+    border: 2px solid var(--confirm-accent);
+}
+
+.confirm-info-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 0;
+    font-size: 0.9rem;
+    color: var(--confirm-dark);
+    font-weight: 500;
+}
+
+.confirm-info-item:not(:last-child) {
+    border-bottom: 1px solid var(--confirm-accent);
+}
+
+.confirm-info-icon {
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 1024px) {
+    .confirm-order-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .confirm-summary-card {
+        position: static;
+    }
+}
+
+@media (max-width: 768px) {
+    .confirm-order-container {
+        padding: 1rem;
+    }
+
+    .confirm-card {
+        padding: 1.25rem;
+    }
+
+    .confirm-item-card {
+        flex-wrap: wrap;
+        gap: 0.75rem;
+    }
+
+    .confirm-item-image {
+        width: 80px;
+        height: 80px;
+    }
+
+    .confirm-item-details {
+        min-width: 0;
+    }
+
+    .summary-row {
+        font-size: 0.9rem;
+    }
+
+    .summary-total-price {
+        font-size: 1.2rem !important;
+    }
+
+    .confirm-card-header {
+        flex-wrap: wrap;
+    }
+
+    .confirm-card-badge {
+        margin-left: 0;
+        margin-top: 0.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .confirm-order-container {
+        padding: 0.75rem;
+    }
+
+    .confirm-card {
+        padding: 1rem;
+        border-radius: 12px;
+    }
+
+    .confirm-card-title {
+        font-size: 1rem;
+    }
+
+    .confirm-item-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .confirm-item-image {
+        width: 100px;
+        height: 100px;
+    }
+
+    .confirm-item-total {
+        text-align: center;
+        width: 100%;
+    }
+
+    .confirm-btn {
+        font-size: 0.9rem;
+        padding: 11px;
+    }
+
+    .summary-row {
+        font-size: 0.85rem;
+    }
+
+    .confirm-alert {
+        font-size: 0.85rem;
+        padding: 0.75rem;
+    }
+}
